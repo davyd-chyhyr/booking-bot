@@ -1,0 +1,18 @@
+{
+  "business_name": "Барбершоп «Приклад»",
+  "timezone": "Europe/Kyiv",
+  "work_start": "10:00",
+  "work_end": "19:00",
+  "slot_step_minutes": 30,
+  "days_ahead": 14,
+  "min_notice_minutes": 60,
+  "reminder_hours": 24,
+  "max_active_per_user": 3,
+  "days_off": [6],
+  "breaks": [["13:00", "14:00"]],
+  "services": [
+    {"key": "haircut", "name": "Стрижка", "duration_minutes": 60},
+    {"key": "beard", "name": "Борода", "duration_minutes": 30},
+    {"key": "combo", "name": "Стрижка + борода", "duration_minutes": 90}
+  ]
+}
