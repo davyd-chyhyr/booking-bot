@@ -11,7 +11,7 @@ from db import Booking
 from dates import WEEKDAYS
 
 HEADERS = ["Дата", "День", "Час", "Послуга", "Хвилин", "Клієнт", "Telegram", "Статус"]
-WIDTHS = [12, 6, 8, 22, 9, 24, 20, 12]
+WIDTHS = [20, 6, 8, 22, 9, 24, 20, 12]  # перша колонка вміщує й підписи підсумків
 STATUS_TEXT = {"active": "активний", "cancelled": "скасований"}
 
 
